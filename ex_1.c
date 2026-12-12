@@ -31,8 +31,8 @@ int eh_primo(int n){
         if (n % i == 0){
             return 0; //retorno 0 se houver divisor 
         }
-    return 1; //retorno 1 pois quero que seja primo
     }
+    return 1; //retorno 1 pois quero que seja primo
 }
 
 int main(){
@@ -42,7 +42,7 @@ int main(){
     printf("Digite um numero: ");
     scanf("%d", &n1);
     r = eh_primo(n1);
-    printf("%d", r);
+    printf("%d\n", r);
 
 
     
