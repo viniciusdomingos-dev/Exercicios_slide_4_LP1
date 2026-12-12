@@ -29,7 +29,7 @@ int eh_primo(int n){
 
     for (int i = 2; i <= raizn; i++){
         if (n % i == 0){
-            return 0; //retorno 0 se houver divisor pra esse cara
+            return 0; //retorno 0 se houver divisor 
         }
     return 1; //retorno 1 pois quero que seja primo
     }
