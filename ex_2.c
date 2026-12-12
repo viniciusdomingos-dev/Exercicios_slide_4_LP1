@@ -19,7 +19,7 @@ int eh_primo(int n){
 
     for (int i = 2; i <= raizn; i++){ 
         if (n % i == 0){
-            return 0; //retorno 0 se houver divisor pra esse cara
+            return 0; //retorno 0 se houver divisor, logo ele não será primo
         }
     }
     return 1; //se nao tiver ninguem que gere resto 0, ele é primo
